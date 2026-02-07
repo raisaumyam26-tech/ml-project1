@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# DVC
+.dvc/
+.dvc/config
+.dvc/tmp/
+.dvc/cache/
+
+# Data and Models (tracked by DVC)
+data/
+models/
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+env/
+
+# MLflow
+mlruns/
+mlflow.db
