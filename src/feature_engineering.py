@@ -42,10 +42,9 @@ def main():
         X, y, test_size=test_size, random_state=random_state
     )
     
-    # Recombine for saving (or save X and y separately, but for simplicity we keep them together here or separate? 
-    # Usually easier to keep them together for DVC tracking of a single file)
-    train_df = pd.concat([X_train, y_train.reset_index(drop=True)], axis=1)
-    test_df = pd.concat([X_test, y_test.reset_index(drop=True)], axis=1)
+    # Recombine for saving
+    train_df = pd.concat([X_train, y_train], axis=1)
+    test_df = pd.concat([X_test, y_test], axis=1)
     
     os.makedirs(os.path.dirname(train_path), exist_ok=True)
     os.makedirs(os.path.dirname(test_path), exist_ok=True)
